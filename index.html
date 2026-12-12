@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2e7d6b">
+<title>oki-port-muse — Museが作ったアプリの起動場所</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="hero">
+  <h1>🚀 oki-port-muse</h1>
+  <p class="sub">Museが作ったアプリの起動場所</p>
+  <p class="note">Muse版は <strong>http://127.0.0.1:8300</strong> で動きます。Claude版とは別ポートなので、同時に使えます。</p>
+</header>
+<main>
+  <div class="controls">
+    <input id="q" type="search" placeholder="アプリを検索（名前・説明・URL）" aria-label="アプリを検索">
+    <select id="sort" aria-label="並べ替え">
+      <option value="recommended">おすすめ順</option>
+      <option value="name">名前順</option>
+      <option value="newest">新しい順</option>
+    </select>
+    <label class="check"><input type="checkbox" id="showHidden"> 非表示にしたアプリも表示</label>
+  </div>
+  <div id="err" class="err" hidden></div>
+  <section id="museSection">
+    <h2>✨ Museが作ったアプリ</h2>
+    <div id="museList" class="grid"></div>
+  </section>
+  <section>
+    <h2>📱 アプリ一覧</h2>
+    <div id="list" class="grid"></div>
+  </section>
+  <p class="hint">★＝お気に入り ／ 👁＝非表示 ／ 「Muse製」「公開」「非公開」はバッジで表示します。お気に入り・非表示はこのブラウザにだけ保存されます（キー：oki-port-muse:）。</p>
+</main>
+<footer>
+  <p>oki-port-muse — 静的サイト（ビルド不要）。編集は <code>apps.json</code> のみ。ローカル起動は <code>起動.bat</code> をダブルクリック。</p>
+  <p>ポート：画像 8100 ／ ComfyUI 8188 ／ 動画 8200 ／ <strong>oki-port-muse 8300</strong> ／ 音楽 8765・8790</p>
+</footer>
+<script src="js/icons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

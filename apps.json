@@ -1,0 +1,42 @@
+{
+  "title": "oki-port-muse",
+  "description": "Museが作ったアプリだけの起動場所",
+  "apps": [
+    {
+      "id": "image-gen-2d-muse",
+      "name": "画像生成AI",
+      "category": "画像・AI",
+      "description": "文章から絵を作る（Muse版）。TailscaleでHTTPSで開く",
+      "url": "https://my-pc.tail9c6e4e.ts.net/",
+      "icon": "🎨",
+      "port": 8101,
+      "public": false,
+      "recommended": true,
+      "muse_made": true
+    },
+    {
+      "id": "image-gen-video-muse",
+      "name": "動画生成AI",
+      "category": "画像・AI",
+      "description": "絵から動画を作る（Muse版）。TailscaleでHTTPSで開く",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8443/",
+      "icon": "🎬",
+      "port": 8200,
+      "public": false,
+      "recommended": true,
+      "muse_made": true
+    },
+    {
+      "id": "oki-port-muse",
+      "name": "起動場所（Muse版）",
+      "category": "ランチャー",
+      "description": "この起動場所そのもの（Muse版）。TailscaleでHTTPSで開く",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8444/",
+      "icon": "🚀",
+      "port": 8300,
+      "public": false,
+      "recommended": true,
+      "muse_made": true
+    }
+  ]
+}
