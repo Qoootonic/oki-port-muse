@@ -1,0 +1,33 @@
+/* oki-port-muse — own stylesheet, dark teal theme (distinct from the Claude version) */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; color: #eaf6f1; background: linear-gradient(160deg, #0f3d33 0%, #14655a 55%, #1d8a7a 100%); min-height: 100vh; }
+.hero { padding: 28px 20px 12px; text-align: center; }
+.hero h1 { margin: 0; font-size: 2rem; }
+.sub { margin: 6px 0; font-size: 1.05rem; opacity: .95; }
+.note { font-size: .9rem; opacity: .85; }
+main { max-width: 960px; margin: 0 auto; padding: 12px 16px 32px; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 18px; }
+.controls input[type="search"] { flex: 1 1 280px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.12); color: #fff; font-size: 1rem; }
+.controls input::placeholder { color: rgba(255,255,255,.65); }
+.controls select { padding: 10px; border-radius: 10px; border: 1px solid rgba(255,255,255,.35); background: #0f3d33; color: #fff; }
+.check { font-size: .9rem; }
+h2 { font-size: 1.15rem; margin: 22px 0 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card { display: block; padding: 14px; border-radius: 14px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); color: #fff; text-decoration: none; backdrop-filter: blur(10px); }
+.card:hover { background: rgba(255,255,255,.2); }
+.card.muse { border-color: #ffd166; background: rgba(255,209,102,.16); }
+.card .icon { font-size: 2rem; line-height: 1; }
+.card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+.card p { margin: 4px 0; font-size: .88rem; opacity: .9; }
+.card .url { font-size: .78rem; opacity: .7; word-break: break-all; }
+.badge { display: inline-block; font-size: .72rem; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,.22); margin-right: 4px; }
+.badge.muse { background: #ffd166; color: #3a2a00; }
+.badge.pub { background: #7ee0a3; color: #06351d; }
+.badge.priv { background: #f0a6a6; color: #4a1010; }
+.card .actions { margin-top: 10px; display: flex; gap: 6px; }
+.card .actions button { padding: 5px 9px; border-radius: 8px; border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; cursor: pointer; font-size: .85rem; }
+.card .actions button[aria-pressed="true"] { background: #ffd166; color: #3a2a00; border-color: #ffd166; }
+.err { padding: 12px; border-radius: 10px; background: #7a1f1f; margin: 10px 0; }
+.hint, footer { font-size: .85rem; opacity: .85; }
+footer { text-align: center; padding: 18px; }
+@media (max-width: 560px) { .hero h1 { font-size: 1.5rem; } .grid { grid-template-columns: 1fr 1fr; } }
