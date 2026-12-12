@@ -21,7 +21,7 @@
       "description": "絵から動画を作る（Muse版）。TailscaleでHTTPSで開く。まだ家のPCに置いていない。置いてから開ける",
       "url": "https://my-pc.tail9c6e4e.ts.net:8443/",
       "icon": "🎬",
-      "port": 8200,
+      "port": 8201,
       "public": false,
       "recommended": true,
       "muse_made": true
