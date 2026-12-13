@@ -12,7 +12,7 @@ Museが作ったアプリの起動場所（ランチャー）です。Claude版 
 | アプリ | URL | ポート |
 |---|---|---|
 | 画像生成AI（image-gen-2D-muse） | https://my-pc.tail9c6e4e.ts.net/ | 8101 |
-| 動画生成AI（image-gen-video-muse） | https://my-pc.tail9c6e4e.ts.net:8443/ | 8200 |
+| 動画生成AI（image-gen-video-muse） | https://my-pc.tail9c6e4e.ts.net:8445/ | 8201 |
 | 起動場所（oki-port-muse 自身） | https://my-pc.tail9c6e4e.ts.net:8444/ | 8300 |
 
 ### 元の一覧（Claude版と同じ10個）
