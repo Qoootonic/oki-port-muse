@@ -4,6 +4,7 @@
   "apps": [
     {
       "id": "image-gen-2d-muse",
+      "server": "image-gen-2d-muse",
       "name": "画像生成AI",
       "category": "画像・AI",
       "description": "文章から絵を作る（Muse版）。TailscaleでHTTPSで開く",
@@ -16,6 +17,7 @@
     },
     {
       "id": "image-gen-video-muse",
+      "server": "image-gen-video-muse",
       "name": "動画生成AI",
       "category": "画像・AI",
       "description": "絵から動画を作る（Muse版）。TailscaleでHTTPSで開く。",
@@ -40,6 +42,7 @@
     },
         {
                 "id": "yt-dl-muse",
+                "server": "yt-dl-muse",
                 "name": "okitube-DL",
                 "category": "動画",
                 "description": "YouTubeダウンロード・ライブラリ・要約（Muse版）。TailscaleでHTTPSで開く。",
