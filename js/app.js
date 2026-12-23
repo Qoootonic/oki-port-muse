@@ -60,7 +60,48 @@
     });
     actions.appendChild(fav); actions.appendChild(hide);
     a.appendChild(actions);
-    return a;
+    if (!app.server) return a;
+    // サーバーが要るアプリ：止まっていれば、起動してから開く。状態の行はリンクの外に置く
+    a.addEventListener("click", function (ev) {
+      if (OkiPanel.needsStart(app)) { ev.preventDefault(); OkiPanel.openWhenReady(app, ctx); }
+    });
+    var box = el("div", "cardbox");
+    box.appendChild(a);
+    box.appendChild(serverLine(app));
+    return box;
+  }
+  var OkiServer = window.OkiServer, OkiPanel = window.OkiPanel;
+  var toastTimer;
+  function toast(t) {
+    var e = document.getElementById("toast");
+    e.textContent = t; e.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { e.classList.remove("show"); }, 2200);
+  }
+  var ctx = { toast: toast };
+  // サーバーの状態（ランプ＋文字）と、起動・停止ボタン
+  function serverLine(app) {
+    var v = OkiServer.view(app.server);
+    var line = el("div", "svline");
+    line.setAttribute("role", "group");
+    line.setAttribute("aria-label", app.name + "のサーバーの状態");
+    var lamp = el("span", "lamp " + v.tone);
+    lamp.setAttribute("aria-hidden", "true");
+    line.appendChild(lamp);
+    line.appendChild(el("span", "svtext", v.text));
+    if (v.queue) line.appendChild(el("span", "queue", "順番待ち" + (v.queue > 1 ? "（" + v.queue + "番目）" : "")));
+    if (v.canControl) {
+      var stopped = v.state === "stopped";
+      var b = el("button", "svbtn " + (stopped ? "svstart" : "svstop"), stopped ? "起動" : "停止");
+      b.type = "button";
+      b.setAttribute("aria-label", app.name + (stopped ? "を起動する" : "を停止する"));
+      b.addEventListener("click", function () {
+        if (stopped) { b.disabled = true; OkiPanel.startApp(app, ctx); }
+        else OkiPanel.stopApp(app, ctx);
+      });
+      line.appendChild(b);
+    }
+    return line;
   }
   function visible(list) {
     var q = state.q.trim().toLowerCase();
@@ -104,11 +145,14 @@
   document.getElementById("sort").addEventListener("change", function (ev) { state.sort = ev.target.value; render(); });
   document.getElementById("showHidden").addEventListener("change", function (ev) { state.showHidden = ev.target.checked; render(); });
 
+  document.getElementById("settings").addEventListener("click", function () { OkiPanel.openSettings(ctx); });
+
   fetch("./apps.json", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("apps.json を読めませんでした (" + r.status + ")"); return r.json(); })
     .then(function (data) {
       apps = data.apps || data || [];
       render();
+      OkiServer.init(render);
     })
     .catch(function (err) {
       showError("アプリ一覧を読めませんでした: " + err.message + " — file:// で直接開かず、HTTP（起動.bat）で開いてください。");
