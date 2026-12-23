@@ -14,6 +14,9 @@ Museが作ったアプリの起動場所（ランチャー）です。Claude版 
 | 画像生成AI（image-gen-2D-muse） | https://my-pc.tail9c6e4e.ts.net/ | 8101 |
 | 動画生成AI（image-gen-video-muse） | https://my-pc.tail9c6e4e.ts.net:8445/ | 8201 |
 | 起動場所（oki-port-muse 自身） | https://my-pc.tail9c6e4e.ts.net:8444/ | 8300 |
+| okitube-DL（yt-dl-muse） | https://my-pc.tail9c6e4e.ts.net:8447/ | 8401 |
+
+okitube-DLはtailnet内のみ（Funnel 443/8443/10000は不使用）。
 
 ### 元の一覧（Claude版と同じ10個）
 TODO、天気、電卓、タイマー、QRコード、レシピ、カレンダー、メモ、音楽（8790）、音楽2（8765）
