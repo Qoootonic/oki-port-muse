@@ -5,7 +5,7 @@ oki-port-muse は **8300** を使います。ほかのアプリとのかぶり�
 ## 使うポート
 | ポート | アプリ | URL |
 |---|---|---|
-| 8101 | 画像生成AI（image-gen-2D-muse） | https://my-pc.tail9c6e4e.ts.net/ （ローカルは http://127.0.0.1:8101/） |
+| 8101 | 画像生成AI（image-gen-2D-muse） | https://my-pc.tail9c6e4e.ts.net:8442/ （ローカルは http://127.0.0.1:8101/） |
 | 8188 | ComfyUI | http://127.0.0.1:8188/ |
 | 8201 | 動画生成AI（image-gen-video-muse） | https://my-pc.tail9c6e4e.ts.net:8445/ （ローカルは http://127.0.0.1:8201/） |
 | 8300 | 起動場所（oki-port-muse）★このアプリ | https://my-pc.tail9c6e4e.ts.net:8444/ （ローカルは http://127.0.0.1:8300/） |

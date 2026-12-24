@@ -8,7 +8,7 @@
       "name": "画像生成AI",
       "category": "画像・AI",
       "description": "文章から絵を作る（Muse版）。TailscaleでHTTPSで開く",
-      "url": "https://my-pc.tail9c6e4e.ts.net/",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8442/",
       "icon": "🎨",
       "port": 8101,
       "public": false,
