@@ -57,4 +57,4 @@ TODO、天気、電卓、タイマー、QRコード、レシピ、カレンダ�
 - `port-map.md` — ポート一覧と衝突チェック方法
 
 ## GitHub Pages に置く場合
-このフォルダを `oki-port-muse` リポジトリの main に置けば、公開サイトは `https://kimu22734121-byte.github.io/oki-port-muse/` になります。その場合も、ローカルの Muse製アプリ（8101 / 8200）は、TailscaleのHTTPS（https://my-pc.tail9c6e4e.ts.net/）でも開けます。
+このフォルダを `oki-port-muse` リポジトリの main に置けば、公開サイトは `https://qoootonic.github.io/oki-port-muse/` になります。その場合も、ローカルの Muse製アプリ（8101 / 8200）は、TailscaleのHTTPS（https://my-pc.tail9c6e4e.ts.net/）でも開けます。
